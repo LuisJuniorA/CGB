@@ -1,2 +1,3 @@
 # CGB_project
-Projet Crédit Général Bank
+
+CGB is an API I had to do for a school project. Nothing interesting
